@@ -1,8 +1,8 @@
 # OrbKord for desktop
 
-OrbKord for macOS, Windows and Linux. Free, no account, everything included.
+OrbKord for macOS, Windows and Linux. Piano transcription, chords and harmony, all on your computer.
 
-**[Download the latest version](https://github.com/RP335/orbkord-desktop/releases/latest)**
+**[Get OrbKord (free license key)](https://bleuorb.gumroad.com/l/nelasq)** · [Latest version](https://github.com/RP335/orbkord-desktop/releases/latest)
 
 ![OrbKord listening to a piano recording: the chord reads B flat over D and the notes are lit on the keyboard](img/listen.png)
 
@@ -10,45 +10,49 @@ OrbKord for macOS, Windows and Linux. Free, no account, everything included.
 
 Everything in OrbKord Pro: chord detection and names, Harmonise, the sequencer, Study mode with its lessons, microtonal tunings, notation, the fretboard, video capture and export.
 
-Two things that only the desktop app does:
+Plus what only the desktop app does:
 
-- **Listen.** Play piano music in Spotify, YouTube, a DAW or any other app. OrbKord transcribes it as it plays: notes, how hard each one was played, and the sustain pedal, with the chords named live. Press Record MIDI to keep a take and save it as a MIDI file.
-- **Audio to MIDI on your computer.** Turn a piano recording into MIDI without credits or uploads.
-
-Solo piano works best. Piano in a full mix (drums, bass, vocals) is coming in an update. [OrbKord Web](https://app.orbkord.net) can do it now.
+- **Listen.** Play piano music in Spotify, YouTube, a DAW or any other app. OrbKord transcribes it as it plays: the notes, how hard each one was played, and the sustain pedal, with the chords named live. Press Record MIDI to keep a take.
+- **Video to MIDI.** Paste a YouTube or Instagram link, or open a video. OrbKord transcribes the piano and plays the video next to the notes, in step with them. You can loop a passage, slow it down, cut a clip and export the MIDI.
+- **Audio to MIDI on your computer,** solo piano or piano in a full mix, with no credits and no upload.
 
 ## Install
 
-**macOS** (Apple Silicon, macOS 13 or later; Listen needs macOS 14.2 or later)
-1. Download the `.dmg`, open it and drag OrbKord to Applications.
-2. Open OrbKord. macOS says it cannot check the app for malicious software, because this version is not notarized by Apple yet.
-3. Open System Settings > Privacy & Security, scroll down and click Open Anyway next to OrbKord. You only do this once per version.
-4. The first time you use Listen, macOS asks to let OrbKord record system audio. Click Allow.
+1. Get a free license key on [Gumroad](https://bleuorb.gumroad.com/l/nelasq). It is in your receipt email and your Gumroad library.
+2. Download the installer for your computer from the [latest release](https://github.com/RP335/orbkord-desktop/releases/latest).
+3. Open OrbKord and enter the key. It activates this computer and works offline after that.
 
-**Windows** (Windows 10 or 11, 64-bit)
-1. Download the `-setup.exe` and run it.
-2. If Windows shows "Windows protected your PC", click More info, then Run anyway. The installer is not signed yet.
+**macOS** (Apple Silicon, macOS 13 or later; Listen needs 14.2 or later)
+- Open the `.dmg` and drag OrbKord to Applications.
+- The first time, macOS says it can't check the app, because it isn't notarized yet. Open System Settings > Privacy & Security and click **Open Anyway**.
+
+**Windows** (10 or 11, 64-bit)
+- Run the `-setup.exe`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The installer isn't signed yet.
 
 **Linux** (64-bit)
-- The `.deb` installs with `sudo apt install ./OrbKord-*.deb`.
-- The `.AppImage` runs as is (`chmod +x` first). On Ubuntu 24.04 and later, if it does not open, use the `.deb` or start it with `--no-sandbox`.
+- The `.AppImage` runs as is: `chmod +x` it first.
+- Or install the `.deb` with `sudo apt install ./OrbKord-*.deb`.
 
-Each release lists SHA-256 checksums next to the files.
-
-## Listen, good to know
-
-- Pick "All computer audio" or one app: macOS 14.2 or later, or Windows 11 / Windows 10 build 20348 or later. On Linux it listens to all computer audio.
-- Notes show up about half a second after you hear them.
-- Listening keeps the computer busy. On a Mac with Apple Silicon it is light. On other computers, plug in a laptop for long sessions.
-- You can also pick a microphone or audio interface and play a real piano into it.
-- On Windows and Linux, Listen is newer and less tested than on a Mac. If it does not pick up your audio, open an issue here.
+Each release lists SHA-256 checksums.
 
 ## Updates
 
-OrbKord checks this page for new versions and tells you when one is out. Download it here and install it over the old one.
+- **1.1 and later** update themselves: OrbKord downloads an update in the background and installs it when you quit. Your key, settings, models and projects stay. Updates are free for the life of your license.
+- **1.0:** download the new version here and install it over the old one. Your activation carries over.
+
+## Help
+
+- **Lost your key:** it is in your Gumroad library, or use OrbKord > License… > Find My License Key.
+- **Moving to a new computer:** OrbKord > License… > Deactivate This Computer, then activate on the new one.
+- **Bugs and questions:** open an issue here.
 
 ## Credits
 
-The piano transcription model is by Qiuqiang Kong, Bochen Li, Xuchen Song, Yuan Wan and Yuxuan Wang: "High-resolution Piano Transcription with Pedals by Regressing Onset and Offset Times" (2020). Weights from [Zenodo 4034264](https://zenodo.org/records/4034264), CC BY 4.0, converted to ONNX. Inference code [piano_transcription_inference](https://github.com/qiuqiangkong/piano_transcription_inference), MIT. Built with Electron and ONNX Runtime.
+- **Piano transcription:**
+  - Kong et al. 2020 (weights CC BY 4.0);
+  - Transkun V2 by Yan, Cwitkowitz and Duan, NeurIPS 2021 (MIT).
+- **Separation:** Demucs by Rouard, Massa and Défossez, ICASSP 2023 (MIT).
+- **Video:** FFmpeg (GPL, run as a separate program), yt-dlp (Unlicense) and Deno (MIT).
+- **Built with:** Electron and ONNX Runtime.
 
-This repository holds the releases. Questions and bugs: open an issue here.
+The full list ships with the app in THIRD_PARTY_NOTICES.md.
