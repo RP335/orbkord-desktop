@@ -2,7 +2,7 @@
 
 OrbKord for macOS, Windows and Linux. Piano transcription, chords and harmony, all on your computer.
 
-**[Get OrbKord (free license key)](https://bleuorb.gumroad.com/l/nelasq)** · [Latest version](https://github.com/RP335/orbkord-desktop/releases/latest)
+**[Buy OrbKord ($9.99 once, on Gumroad)](https://bleuorb.gumroad.com/l/nelasq)** · [Latest version](https://github.com/RP335/orbkord-desktop/releases/latest)
 
 ![OrbKord listening to a piano recording: the chord reads B flat over D and the notes are lit on the keyboard](img/listen.png)
 
@@ -18,12 +18,12 @@ Plus what only the desktop app does:
 
 ## Install
 
-1. Get a free license key on [Gumroad](https://bleuorb.gumroad.com/l/nelasq). It is in your receipt email and your Gumroad library.
+1. Buy a license key on [Gumroad](https://bleuorb.gumroad.com/l/nelasq) ($9.99, one time). It is in your receipt email and your Gumroad library. One key works on up to 3 computers.
 2. Download the installer for your computer from the [latest release](https://github.com/RP335/orbkord-desktop/releases/latest).
 3. Open OrbKord and enter the key. It activates this computer and works offline after that.
 
-**macOS** (Apple Silicon, macOS 13 or later; Listen needs 14.2 or later)
-- Open the `.dmg` and drag OrbKord to Applications.
+**macOS** (Apple Silicon or Intel, macOS 13 or later; Listen needs 14.2 or later)
+- Pick `-mac-arm64` for Apple Silicon or `-mac-x64` for Intel. Open the `.dmg` and drag OrbKord to Applications.
 - The first time, macOS says it can't check the app, because it isn't notarized yet. Open System Settings > Privacy & Security and click **Open Anyway**.
 
 **Windows** (10 or 11, 64-bit)
