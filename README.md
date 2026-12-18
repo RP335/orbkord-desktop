@@ -22,7 +22,7 @@ Plus what only the desktop app does:
 2. Download the installer for your computer from the [latest release](https://github.com/RP335/orbkord-desktop/releases/latest).
 3. Open OrbKord and enter the key. It activates this computer and works offline after that.
 
-**macOS** (Apple Silicon or Intel, macOS 13 or later; Listen needs 14.2 or later)
+**macOS** (Apple Silicon or Intel, macOS 13.4 or later; Listen needs 14.2 or later)
 - Pick `-mac-arm64` for Apple Silicon or `-mac-x64` for Intel. Open the `.dmg` and drag OrbKord to Applications.
 - The first time, macOS says it can't check the app, because it isn't notarized yet. Open System Settings > Privacy & Security and click **Open Anyway**.
 
